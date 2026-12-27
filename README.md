@@ -1,1 +1,1 @@
-# Face-Detection-Mini-Project.
+# Face-Detection-Mini-Project
